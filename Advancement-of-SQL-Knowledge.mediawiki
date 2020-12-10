@@ -1,8 +1,8 @@
 One language that was taught was SQL, which is a well known language used in businesses or with program developers to help assist in maintaining and updating database information as well as certain tables. SQL is used at my current company so as I was taught in school, I got to apply my understanding into a career. One of the sql codes was altered and changed as more knowledge was learned. Below are a few steps that were in place to alter the code to make it more universal and easier to understand.
 
 1. Assess Code
-    1.Determine what loops are needed
-    2.Determine if (if/else) statements will work
+    *Determine what loops are needed
+    *Determine if (if/else) statements will work
 2.Remove Code from Codio
 3. Rewrite and organize new code
     *Put all statements that correlate together in one loop
