@@ -1,1 +1,1 @@
-x
+This page shows the understanding of databases, algorithms and data structures and software design and engineering. It explains about two scripts attached to this page, SQL Advancement New and Python Advancement. They will be referred to in the documents as SQL script or artifact and Python script or artifact. If you would like a code review to explain in more detail please request at any time!
